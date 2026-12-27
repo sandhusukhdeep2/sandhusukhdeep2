@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+<style>
+  :root{--blue:#0012d6;--pale:#a8b4ff;--font:'Hanken Grotesk',sans-serif;--mono:'JetBrains Mono',monospace}
+  *{margin:0;padding:0;box-sizing:border-box}
+  body{width:1280px;height:340px;overflow:hidden;font-family:var(--font)}
+  .bg{position:relative;width:1280px;height:340px;background:var(--blue);overflow:hidden}
+  .orb-big{position:absolute;width:640px;aspect-ratio:1;border-radius:50%;background:#fff;right:-160px;top:60px}
+  .orb-line{position:absolute;width:420px;aspect-ratio:1;border-radius:50%;border:2px solid rgba(255,255,255,.25);right:150px;top:-150px}
+  .head{position:absolute;left:64px;top:52px;color:#fff;z-index:3}
+  .eyebrow{font-family:var(--mono);font-size:13px;letter-spacing:.08em;color:rgba(255,255,255,.75);margin-bottom:16px}
+  h1{font-weight:400;font-size:46px;line-height:1.22;letter-spacing:-.02em}
+  h1 .pale{color:var(--pale)}
+  .pic{position:absolute;width:210px;aspect-ratio:1;border-radius:50%;right:212px;top:88px;z-index:4}
+  .pic img{position:relative;z-index:2;width:100%;height:100%;border-radius:50%;object-fit:cover;object-position:35% 25%;display:block;border:6px solid #fff;box-shadow:0 24px 60px -18px rgba(0,8,90,.5)}
+  .arc{position:absolute;inset:-16%;border-radius:50%;border:8px solid transparent;border-top-color:#8f9bff;border-right-color:#8f9bff;z-index:1}
+</style>
+</head>
+<body>
+<div class="bg">
+  <div class="orb-line"></div>
+  <div class="orb-big"></div>
+  <div class="head">
+    <div class="eyebrow">/ 2026 · NSW · AUSTRALIA — SUKHDEEP SINGH SANDHU</div>
+    <h1>Applied AI engineer.<br>Agent systems · MCP · iOS.<br><span class="pale">Software that proves its work.</span></h1>
+  </div>
+  <div class="pic">
+    <i class="arc"></i>
+    <img src="photo.jpg" alt="">
+  </div>
+</div>
+</body>
+</html>
