@@ -6,7 +6,7 @@ I build **agent harnesses** — the orchestration, verification & governance lay
 
 <p align="center">
   <img src="https://img.shields.io/badge/products_shipped_·_in_flight-5-0012d6?style=flat-square" alt="5 products">
-  <img src="https://img.shields.io/badge/tests_across_shipped_code-5%2C987-0012d6?style=flat-square" alt="5,987 tests">
+  <img src="https://img.shields.io/badge/verified_tests_in_shipped_code-5%2C208-0012d6?style=flat-square" alt="5,208 verified tests (SC Prism suites: 3,577 client + 57 Rust + 1,574 Python)">
   <img src="https://img.shields.io/badge/themeforest_sales_·_since_2019-2%2C400+-0012d6?style=flat-square" alt="2,400+ sales">
   <img src="https://img.shields.io/badge/servers_·_trackers_·_telemetry-0-06060a?style=flat-square" alt="0 trackers">
 </p>
